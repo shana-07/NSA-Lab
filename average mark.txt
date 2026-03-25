@@ -1,0 +1,18 @@
+#!/bin/bash
+echo "Enter mark of student1"
+read s1
+echo "Enter mark of student2"
+read s2
+echo "Enter mark of student3"
+read s3
+avg=$((( s1 + s2 + s3 ) / 3 ))
+echo "avg" $avg
+if [ $avg -ge 80 ]
+then
+        echo "A Grade"
+elif [ $avg -ge 60 ]
+then
+        echo "B Grade"
+else
+        echo "fail"
+fi
